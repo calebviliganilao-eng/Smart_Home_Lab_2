@@ -1,8 +1,16 @@
 # Making Your Home Smart — ESP32 BLE Mesh Smart Home
 
+## Current Lab 2 firmware and verification
+
+This checkout uses a GPIO27 digital light sensor, a GPIO4 relay, and an ESP32-S3 N16R8 Wi-Fi gateway. Use the current setup guide for these boards. The original design notes below describe a TSL2561 lux sensor and three ESP32 DevKits.
+
+- [Windows setup and verification guide](docs/LAB_2_SETUP.md)
+- [Lab report](docs/LAB_2_REPORT.md) and [editable Word copy](docs/Lab%202%20Report.docx)
+- [PlatformIO results screenshot](docs/verification/platformio-results.png)
+
 A three-node smart home system built with **ESP32** and **ESP-IDF** (via **PlatformIO**) that communicates over a **Bluetooth Low Energy (BLE) Mesh** network. It features an ambient light sensor, a relay-controlled switch, and a Wi-Fi-to-BLE gateway with a built-in web interface.
 
-> For detailed architecture, BLE mesh model mappings, firmware APIs, and test scenarios, see [Documentation](docs/DOCUMENTATION.md).
+> For detailed architecture, BLE mesh model mappings, firmware APIs, and test scenarios, see [Documentation](docs/Lab_2-documentation.md).
 
 ---
 

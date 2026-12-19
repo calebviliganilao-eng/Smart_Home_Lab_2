@@ -1,0 +1,20 @@
+LAB 2 / PLATFORMIO RESULTS
+Windows PC  |  2026-12-19 21:14 PHT  |  commit e9e7d8e
+PlatformIO Core 6.2.0  |  ESP-IDF 5.1.1
+
+01_sensor
+  pio test   4 test cases: 4 succeeded       exit=0 duration=5.67s
+  pio check  2 succeeded                     exit=0 duration=16.91s
+  pio run    2 succeeded                     exit=0 duration=20.19s
+
+02_switch
+  pio test   2 test cases: 2 succeeded       exit=0 duration=2.7s
+  pio check  2 succeeded                     exit=0 duration=10.05s
+  pio run    2 succeeded                     exit=0 duration=18.17s
+
+03_gateway
+  pio test   4 test cases: 4 succeeded       exit=0 duration=2.38s
+  pio check  2 succeeded                     exit=0 duration=10.06s
+  pio run    2 succeeded                     exit=0 duration=18.65s
+
+10 native tests passed. Firmware and native builds passed.
