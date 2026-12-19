@@ -1,8 +1,10 @@
 # Lab 2 — ESP32 Smart Home
 
-**Lab report by Caleb Viliganilao**
+Students:
+Caleb Viliganilao
+Abigil Casas
+Mejos Guido
 
-December 19, 2026
 
 ## Objective
 
