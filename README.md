@@ -148,3 +148,5 @@ The gateway firmware exceeds the default 1 MB app partition, so `partitions.csv`
 2. **Web UI → OFF:** Select **OFF** and submit → switch relay turns **OFF**.
 3. **Dark Environment (< 30 lux):** Cover the TSL2561 sensor → switch relay turns **ON**.
 4. **Bright Environment (≥ 30 lux):** Expose the TSL2561 sensor to light → switch relay turns **OFF**.
+
+---
