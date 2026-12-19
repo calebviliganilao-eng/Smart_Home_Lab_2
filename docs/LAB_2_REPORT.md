@@ -32,9 +32,7 @@ I ran `pio test`, `pio check`, and `pio run` in each project folder on a Windows
 
 All nine commands exited with code 0. Cppcheck reported six low severity style notices per project and zero medium or high severity findings. Flash percentages use the application partition capacity reported by PlatformIO.
 
-![Windows screenshot showing all nine PlatformIO results](verification/platformio-results.png)
-
-Windows screenshot of the result summary extracted from the saved PlatformIO logs. See the [text results](verification/PlatformIO%20Results.txt) for exit codes and timings.
+See the [VS Code terminal screenshots](verification/README.md) for the test and build output. The [gateway Cppcheck log](verification/gateway-check.txt) records its static check. The [saved results](verification/PlatformIO%20Results.txt) list exit codes and timings.
 
 ## Conclusion
 

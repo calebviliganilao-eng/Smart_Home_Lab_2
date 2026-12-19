@@ -1,0 +1,25 @@
+Checking esp32s3_n16r8 > cppcheck (board: esp32-s3-devkitc-1; platform: espressif32@6.4.0; framework: espidf)
+--------------------------------------------------------------------------------
+src\home_mesh.c:24: [low:style] The function 'home_mesh_is_provisioned' is never used. [unusedFunction]
+src\home_mesh.c:29: [low:style] The function 'home_mesh_net_idx' is never used. [unusedFunction]
+src\home_mesh.c:93: [low:style] The function 'home_mesh_start' is never used. [unusedFunction]
+src\main.c:491: [low:style] The function 'app_main' is never used. [unusedFunction]
+========================== [PASSED] Took 0.20 seconds ==========================
+Checking native_tests > cppcheck (platform: native)
+--------------------------------------------------------------------------------
+test\test_gateway_page\test_main.c:9: [low:style] The function 'setUp' is never used. [unusedFunction]
+test\test_gateway_page\test_main.c:10: [low:style] The function 'tearDown' is never used. [unusedFunction]
+========================== [PASSED] Took 0.09 seconds ==========================
+
+Component                HIGH    MEDIUM    LOW
+----------------------  ------  --------  -----
+src                       0        0        4
+test\test_gateway_page    0        0        2
+
+Total                     0        0        6
+
+Environment    Tool      Status    Duration
+-------------  --------  --------  ------------
+esp32s3_n16r8  cppcheck  PASSED    00:00:00.197
+native_tests   cppcheck  PASSED    00:00:00.089
+========================= 2 succeeded in 00:00:00.286 =========================

@@ -6,7 +6,7 @@ This checkout uses a GPIO27 digital light sensor, a GPIO4 relay, and an ESP32-S3
 
 - [Windows setup and verification guide](docs/LAB_2_SETUP.md)
 - [Lab report](docs/LAB_2_REPORT.md) and [editable Word copy](docs/Lab%202%20Report.docx)
-- [PlatformIO results screenshot](docs/verification/platformio-results.png)
+- [VS Code PlatformIO screenshots](docs/verification/README.md)
 
 A three-node smart home system built with **ESP32** and **ESP-IDF** (via **PlatformIO**) that communicates over a **Bluetooth Low Energy (BLE) Mesh** network. It features an ambient light sensor, a relay-controlled switch, and a Wi-Fi-to-BLE gateway with a built-in web interface.
 
